@@ -208,7 +208,8 @@ with tab1:
             "BP_Systolic": bp,
             "Heart_Rate": hr,
             "Temperature": temp
-        }
+        } 
+        
 
         # 2. One-Hot Encode Symptoms
         # Note: Must use exact same list as training
