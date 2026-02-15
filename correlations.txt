@@ -1,0 +1,14 @@
+Correlation with Risk_Level:
+Risk_Encoded                1.000000
+Has_Heart_Disease           0.011716
+Has_Cough                   0.009503
+Has_Fever                   0.007521
+Has_Hypertension            0.004323
+Has_Headache               -0.000821
+Heart_Rate                 -0.002547
+Has_Diabetes               -0.002756
+Has_Breathing_Difficulty   -0.004419
+Age                        -0.010939
+Has_Chest_Pain             -0.011401
+Has_Asthma                 -0.016080
+Name: Risk_Encoded, dtype: float64

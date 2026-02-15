@@ -1,0 +1,19 @@
+PATIENT MEDICAL RECORD
+Date: 2026-02-15
+Hospital ID: STL-General
+
+PATIENT DETAILS:
+Name: John Doe
+Age: 58
+Gender: Male
+
+VITALS:
+BP_Systolic: 145 mmHg
+Heart_Rate: 92 bpm
+Temperature: 98.6 F
+
+CLINICAL NOTES:
+Patient presents with complaints of Chest Pain and mild Dizziness. 
+History of Hypertension noted. 
+No known allergies.
+Requesting triage assessment.

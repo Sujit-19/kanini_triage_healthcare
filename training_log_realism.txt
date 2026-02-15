@@ -1,0 +1,30 @@
+Dataset loaded successfully.
+
+Training Risk Model...
+Risk Model Accuracy: 0.9906
+              precision    recall  f1-score   support
+
+        High       0.99      0.99      0.99       733
+         Low       1.00      1.00      1.00       680
+      Medium       0.96      0.96      0.96       187
+
+    accuracy                           0.99      1600
+   macro avg       0.98      0.98      0.98      1600
+weighted avg       0.99      0.99      0.99      1600
+
+
+Training Department Model...
+Department Model Accuracy: 1.0000
+                  precision    recall  f1-score   support
+
+      Cardiology       1.00      1.00      1.00       526
+General Medicine       1.00      1.00      1.00       408
+       Neurology       1.00      1.00      1.00       231
+     Pulmonology       1.00      1.00      1.00       435
+
+        accuracy                           1.00      1600
+       macro avg       1.00      1.00      1.00      1600
+    weighted avg       1.00      1.00      1.00      1600
+
+
+All models and artifacts saved successfully.

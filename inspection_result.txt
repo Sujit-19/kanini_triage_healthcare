@@ -1,0 +1,46 @@
+Dataset Loaded Successfully
+Shape: (8000, 9)
+
+--- Risk Level Distribution ---
+Risk_Level
+Medium    0.492875
+Low       0.262625
+High      0.244500
+Name: proportion, dtype: float64
+
+--- Missing Values ---
+Age                           0
+Gender                        0
+Symptoms                      0
+Heart_Rate                    0
+Temperature                   0
+Pre_Existing_Conditions    1985
+Risk_Level                    0
+BP_Systolic                   0
+BP_Diastolic                  0
+dtype: int64
+
+--- Symptoms Analysis ---
+Symptoms
+Headache                1931
+Chest Pain              1560
+Breathing Difficulty    1548
+Cough                   1495
+Fever                   1466
+Name: count, dtype: int64
+
+--- Conditions Analysis ---
+Pre_Existing_Conditions
+Diabetes         1688
+Asthma           1466
+Hypertension     1463
+Heart Disease    1398
+Name: count, dtype: int64
+
+--- Correlation with Risk Level ---
+Risk_Encoded    1.000000
+Heart_Rate     -0.002547
+BP_Systolic    -0.003688
+Temperature    -0.006759
+Age            -0.010939
+Name: Risk_Encoded, dtype: float64
