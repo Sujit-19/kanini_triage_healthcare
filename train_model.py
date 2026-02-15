@@ -138,16 +138,30 @@ def assign_department(row):
 
     # --- Priority 1.5: Chest Pain (Safety First) ---
     if "Chest Pain" in symptoms:
+        # Only route to Cardiology if HIGH probability
         if "Heart Disease" in conditions: return "Cardiology"
-        if age > 40: return "Cardiology"
-        if sys_bp > 160 or sys_bp < 90: return "Cardiology"
+        if age > 40 and (sys_bp > 150 or sys_bp < 90): return "Cardiology"
         if "Trauma" in conditions: return "Orthopedics"
-        return "General Medicine" # Low risk CP
-
+        # Otherwise, could be Musculoskeletal (Orthopedics) or GERD (Gen Med) or Respiratory (Pulm)
+        if "Cough" in symptoms: return "Pulmonology"
+        
     # --- Priority 2: Pre-Existing Conditions (Dominance Rule) ---
-    # User: "if they have pre-existing conditions, strongly put them to their respective departments"
+    # User: "if they have pre-existing conditions, put them to their respective departments"
     
+    # NEPHROLOGY (Kidney) - Added Priority
+    if "Kidney Disease" in conditions: return "Nephrology"
+    
+    # CARDIOLOGY
     if "Heart Disease" in conditions: return "Cardiology"
+    
+    # PULMONOLOGY
+    if "Asthma" in conditions or "COPD" in conditions: return "Pulmonology"
+    
+    # GENERAL MEDICINE (Diabetes/HTN often managed here unless complications)
+    if "Diabetes" in conditions: return "Endocrinology" # Or Gen Med if unavailable
+    if "Hypertension" in conditions: return "Cardiology" # Often Cardio, but can be Gen Med
+    
+    if "Liver Disease" in conditions: return "Gastroenterology" # Or Gen Med
     if "Kidney Disease" in conditions: return "Nephrology"
     if "Liver Disease" in conditions: return "Gastroenterology"
     if "Asthma" in conditions or "COPD" in conditions: return "Pulmonology"
